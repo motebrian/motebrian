@@ -9,7 +9,7 @@ I turn messy, multi-source data — surveys, admin records, and interviews — i
 ---
 
 ### 🔭 What I'm working on
-- MSME Lending Portfolio and Valuing a Big Tech Company with an abnormal CAPEX
+- Financial Analysis tool that can handle both FCFF and FCFE
 - Building end-to-end **ML workflows** — data → model → deployment
 - Publishing hands-on **data analytics tutorials** on [YouTube](https://www.youtube.com/@MotetheAnalyst)
 
